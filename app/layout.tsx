@@ -5,19 +5,17 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "BazarAfghan | Online Marketplace",
   description:
-    "Discover and shop products from Afghan sellers.",
+    "Discover Afghan products and support local sellers.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
-      <body className="antialiased">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

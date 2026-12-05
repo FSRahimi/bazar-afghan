@@ -17,7 +17,7 @@ export default function NotFoundPage() {
         </h2>
 
         <p className="mt-5 leading-8 text-gray-500">
-          Sorry, we couldn't find this product.
+          Sorry, we couldnt find this product.
           It may have been removed or the URL
           may be incorrect.
         </p>
